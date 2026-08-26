@@ -5,4 +5,4 @@ services:
     container_name: stick-it-homepage
     working_dir: /app
     ports:
-      - "3003:3000"
+      - "3003:80"
