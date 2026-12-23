@@ -15,15 +15,19 @@ test("the homepage builds to a static, accessible product page", async () => {
   }
 
   assert.match(html, /<a[^>]+href="#main-content"[^>]*>Skip to content<\/a>/);
-  assert.match(html, /Your sticker map for places worth remembering/);
-  assert.match(html, /See stickers on the map/);
+  assert.match(html, /Where do\s*<br\s*\/?>\s*stickers/);
+  assert.match(html, /Map your finds/);
   assert.match(html, /Follow the feed/);
   assert.match(html, /Play together/);
-  assert.match(html, /data-menu-toggle/);
   assert.match(html, /href="#features"/);
-  assert.match(html, /href="#download"/);
-  assert.match(html, /apps\.apple\.com\/de\/app\/stick-it-map\/id6446781455/);
-  assert.match(html, /play\.google\.com\/store\/apps\/details\?id=com\.TheGermanApps\.buff_lisa/);
+  assert.match(html, /href="#get"/);
+  assert.match(html, /href="https:\/\/stick-it\.lr-projects\.de\/"/);
+  assert.match(html, /Add\s+to\s+Home\s+Screen/);
+  assert.match(
+    html,
+    /play\.google\.com\/store\/apps\/details\?id=com\.TheGermanApps\.buff_lisa/,
+  );
+  assert.doesNotMatch(html, /apps\.apple\.com|App Store/i);
 });
 
 test("the project has no Next.js or React runtime files or dependencies", async () => {
@@ -35,11 +39,29 @@ test("the project has no Next.js or React runtime files or dependencies", async 
     ...packageJson.devDependencies,
   };
 
-  for (const dependency of ["next", "react", "react-dom", "tailwindcss", "framer-motion"]) {
-    assert.equal(dependencies[dependency], undefined, `${dependency} is still installed`);
+  for (const dependency of [
+    "next",
+    "react",
+    "react-dom",
+    "tailwindcss",
+    "framer-motion",
+  ]) {
+    assert.equal(
+      dependencies[dependency],
+      undefined,
+      `${dependency} is still installed`,
+    );
   }
 
-  for (const path of ["next.config.js", "next-env.d.ts", "src/app", "src/components"]) {
-    await assert.rejects(access(new URL(path, projectRoot)), `${path} still exists`);
+  for (const path of [
+    "next.config.js",
+    "next-env.d.ts",
+    "src/app",
+    "src/components",
+  ]) {
+    await assert.rejects(
+      access(new URL(path, projectRoot)),
+      `${path} still exists`,
+    );
   }
 });
