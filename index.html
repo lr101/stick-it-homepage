@@ -1,261 +1,294 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Stick-It Map turns the places you visit into a shared collection of stickers, photos, and memories."
+      content="Snap a sticker, pin it to the exact spot and see how far your group’s design travels. Stick-It Map runs in your browser on phone and desktop."
     />
-    <meta name="theme-color" content="#1c1d18" />
+    <meta name="theme-color" content="#bce6ff" />
     <link rel="icon" href="/favicon.ico" />
-    <title>Stick-It Map | Map the places you love</title>
+    <title>Stick-It Map | Follow your stickers around the world</title>
+    <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="site-header">
-      <div class="site-header__inner container">
-        <a class="brand" href="/" aria-label="Stick-It Map home">
-          <img class="brand__mark" src="/icons/logo-round.png" alt="" width="80" height="80" />
-          <span>Stick-It <span class="brand__accent">Map</span></span>
-        </a>
-
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="#features">Features</a>
-          <a href="https://www.etsy.com/shop/MonaSticker">Our stickers</a>
-          <a href="https://stick-it.lr-projects.de/public/delete-account/code">Delete account</a>
-          <a class="nav-cta" href="#download">Get the app</a>
-        </nav>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          data-menu-toggle
-          aria-controls="mobile-menu"
-          aria-expanded="false"
-        >
-          <span>Menu</span>
-          <svg viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M4 6.5h12M4 10h12M4 13.5h12" />
-          </svg>
-        </button>
-
-        <div class="mobile-menu" id="mobile-menu" data-menu hidden>
-          <nav aria-label="Mobile navigation">
-            <a href="#features">Features</a>
-            <a href="https://www.etsy.com/shop/MonaSticker">Our stickers</a>
-            <a href="https://stick-it.lr-projects.de/public/delete-account/code">Delete account</a>
-            <a class="mobile-menu__cta" href="#download">Get the app</a>
-          </nav>
-        </div>
-      </div>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <header>
+      <a class="logo" href="/"
+        ><img alt="" src="/media/penguin.webp" />Stick-It Map</a
+      >
+      <nav>
+        <a href="#features">Features</a
+        ><a href="https://www.etsy.com/shop/MonaSticker"
+          >Our stickers
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a href="#get">Get the app</a>
+      </nav>
     </header>
-
     <main id="main-content">
-      <section class="hero" aria-labelledby="hero-heading">
-        <div class="hero__backgrounds" aria-hidden="true">
-          <img class="hero__background is-active" data-hero-slide src="/images/background/1.jpg" alt="" />
-          <img class="hero__background" data-hero-slide src="/images/background/2.jpg" alt="" />
-          <img class="hero__background" data-hero-slide src="/images/background/3.jpg" alt="" />
-        </div>
-        <div class="hero__shade" aria-hidden="true"></div>
-
-        <div class="hero__inner container">
-          <div class="hero__copy">
-            <p class="eyebrow eyebrow--light">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              A map for the things you find
-            </p>
-            <h1 id="hero-heading">Your sticker map for places worth remembering.</h1>
-            <p class="hero__lede">
-              Pin a sticker, add a photo, and build a shared map with the people you explore with.
-            </p>
-
-            <div class="store-buttons" aria-label="Download Stick-It Map">
-              <a class="store-button store-button--light" href="https://apps.apple.com/de/app/stick-it-map/id6446781455" target="_blank" rel="noopener noreferrer">
-                <span class="store-button__copy">
-                  <span class="store-button__label">Download on</span>
-                  <span class="store-button__name">App Store</span>
-                </span>
-                <svg viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M5 15 15 5m0 0H7m8 0v8" />
-                </svg>
-              </a>
-              <a class="store-button store-button--light" href="https://play.google.com/store/apps/details?id=com.TheGermanApps.buff_lisa" target="_blank" rel="noopener noreferrer">
-                <span class="store-button__copy">
-                  <span class="store-button__label">Get it on</span>
-                  <span class="store-button__name">Google Play</span>
-                </span>
-                <svg viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M5 15 15 5m0 0H7m8 0v8" />
-                </svg>
-              </a>
-            </div>
-
-            <div class="hero__stats" aria-label="What you can do with Stick-It Map">
-              <div>
-                <strong>Map it</strong>
-                <span>Save the exact spot</span>
-              </div>
-              <div>
-                <strong>Share it</strong>
-                <span>Keep your group close</span>
-              </div>
-              <div>
-                <strong>Find more</strong>
-                <span>Follow the trail</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero__visual">
-            <div class="hero__orbit hero__orbit--large" aria-hidden="true"></div>
-            <div class="hero__orbit hero__orbit--small" aria-hidden="true"></div>
-            <div class="hero-phone">
-              <img src="/images/phone/1.png" alt="Stick-It Map showing stickers across Europe" width="1018" height="2048" fetchpriority="high" />
-              <div class="hero-phone__badge">
-                <span class="hero-phone__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path d="M12 21s7-5.2 7-11A7 7 0 1 0 5 10c0 5.8 7 11 7 11Z" />
-                    <circle cx="12" cy="10" r="2.25" />
-                  </svg>
-                </span>
-                <span>
-                  <span class="hero-phone__label">Your next find</span>
-                  <strong>Starts with one pin.</strong>
-                </span>
-              </div>
-            </div>
+      <section class="hero" data-hero>
+        <div>
+          <h1>Where do <br />stickers<br /><span>end up?</span></h1>
+          <p>
+            Snap a sticker, pin it to the map and see how far your design
+            travels with friends.
+          </p>
+          <div class="actions">
+            <a class="open" href="https://stick-it.lr-projects.de/"
+              >Open the web app
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M2 12h19m-8-8 8 8-8 8" /></svg
+            ></a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.TheGermanApps.buff_lisa"
+              ><svg aria-hidden="true" viewBox="0 0 24 24" class="play">
+                <path d="M3 2v20l18-10Z M4 3l12 12M4 21l12-12" /></svg
+              >Get it on Google Play</a
+            >
           </div>
         </div>
-
-        <a class="scroll-cue" href="#features">
-          Explore the app
-          <svg viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M10 3v13m0 0 5-5m-5 5-5-5" />
+        <div class="atlas" aria-hidden="true">
+          <svg viewBox="0 0 600 600">
+            <defs>
+              <mask
+                id="route-reveal"
+                maskUnits="userSpaceOnUse"
+                x="-60"
+                y="0"
+                width="720"
+                height="600"
+              >
+                <path
+                  class="route-pen"
+                  pathLength="1"
+                  d="M123 160C-95 386 119 545 398 338S564 39 434 132C287 237 206 417 380 484Q487 524 527 427"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="16"
+                />
+              </mask>
+              <clipPath id="earth">
+                <circle cx="300" cy="300" r="248" />
+              </clipPath>
+            </defs>
+            <g class="globe">
+              <g transform="rotate(-17 300 300)" clip-path="url(#earth)">
+                <circle cx="300" cy="300" r="248" fill="#2853df" />
+                <g fill="#89e6ad">
+                  <path
+                    d="M0 30H236l-22 34-52 29 5 26-36 13-7 32 20 24 13-32 19 2 6 22 33 4-6 21-43 18-21 26-25 3-10 37-13-3-7-26-18 7 11 42 39 22 23-5 24 16 24 3 19 29 51 24-19 35-25 5-11 38-42 21-12 40-24-18 5-103-27-33 10-42-55-41L0 256Z"
+                  />
+                  <path
+                    d="M209 71l23 30 7 39 25-8 12-33 43-21 9-45-83 5Z M284 159l22-8 12 11-27 9Z"
+                  />
+                  <path
+                    d="M336 43l50 69-37 26-19 45 14 8 23-28 1 32-37 14-7 16-33 1-3 27 26 1 17-17 26 9 10 20 10-10-12-24 26 12 9 25 33-4 9 27-32-3-18 17-31-13-11-25-49-2-34 25-17 40 14 34 49 7 13 28-2 26 24 57 28-8 31-48-2-31 34-46-27 4-21-46 39 33 40-23-31-28 42 12 24 57 19-44 18-7 28 40 42-25V33Z M428 435l14-26 8 30-19 22Z M301 212l9-29 12 24Z"
+                  />
+                </g>
+                <g
+                  fill="none"
+                  stroke="#132e78"
+                  stroke-width="1.5"
+                  opacity=".56"
+                >
+                  <ellipse cx="300" cy="300" rx="201" ry="248" />
+                  <ellipse cx="300" cy="300" rx="113" ry="248" />
+                  <path
+                    d="M300 52v496M40 300h520M50 198Q300 247 550 198M98 116Q300 176 502 116M50 402Q300 353 550 402M98 484Q300 424 502 484"
+                  />
+                </g>
+              </g>
+            </g>
+            <g mask="url(#route-reveal)">
+              <path
+                class="route"
+                id="route"
+                d="M123 160C-95 386 119 545 398 338S564 39 434 132C287 237 206 417 380 484Q487 524 527 427"
+                fill="none"
+                stroke="white"
+                stroke-width="5"
+                stroke-dasharray="10 13"
+                stroke-linecap="round"
+              />
+            </g>
+            <g fill="currentColor">
+              <path
+                class="spark"
+                id="spark"
+                d="M75 354Q76 385 99 387Q76 390 75 421Q72 390 51 387Q72 385 75 354"
+              />
+              <g transform="translate(443 -168) scale(.8)">
+                <use href="#spark" />
+              </g>
+              <g transform="translate(142 -119) scale(.5)">
+                <use href="#spark" />
+              </g>
+            </g>
+            <g data-traveller></g>
           </svg>
-        </a>
-      </section>
-
-      <section class="features" id="features" aria-labelledby="features-heading">
-        <div class="container">
-          <div class="section-intro">
-            <p class="eyebrow">One app, many ways to explore</p>
-            <h2 id="features-heading">Make every stop part of your story.</h2>
-            <p>
-              Stick-It Map turns the places you visit into a shared collection. Pin a sticker, add a photo, and see what your group has found.
-            </p>
-          </div>
-
-          <div class="feature-list">
-            <article class="feature-row" id="map" aria-labelledby="map-heading">
-              <div class="feature-art">
-                <div class="feature-art__frame">
-                  <span class="feature-art__glow" aria-hidden="true"></span>
-                  <img src="/images/phone/1.png" alt="Stick-It Map showing sticker counts across a map of Europe" width="520" height="1046" loading="lazy" />
-                </div>
-              </div>
-              <div class="feature-copy">
-                <p class="eyebrow">01 / Explore</p>
-                <h3 id="map-heading">See stickers on the map</h3>
-                <p>
-                  Every sticker lands on the map where it was added. Filter by group, zoom into a new place, and find the spots worth a closer look.
-                </p>
-                <div class="feature-detail"><span>01</span>Map your finds</div>
-              </div>
-            </article>
-
-            <article class="feature-row feature-row--reverse" id="feed" aria-labelledby="feed-heading">
-              <div class="feature-art">
-                <div class="feature-art__frame">
-                  <span class="feature-art__glow" aria-hidden="true"></span>
-                  <img src="/images/phone/2.jpg" alt="Stick-It Map feed filled with photos and sticker updates" width="520" height="1046" loading="lazy" />
-                </div>
-              </div>
-              <div class="feature-copy">
-                <p class="eyebrow">02 / Follow</p>
-                <h3 id="feed-heading">Follow the feed</h3>
-                <p>
-                  Your group&apos;s newest finds stay in one feed. Browse the photos, leave a like, and keep up with the places your friends are exploring.
-                </p>
-                <div class="feature-detail"><span>02</span>Keep up with your crew</div>
-              </div>
-            </article>
-
-            <article class="feature-row" id="groups" aria-labelledby="groups-heading">
-              <div class="feature-art">
-                <div class="feature-art__frame">
-                  <span class="feature-art__glow" aria-hidden="true"></span>
-                  <img src="/images/phone/3.png" alt="Stick-It Map showing a local sticker leaderboard" width="520" height="1046" loading="lazy" />
-                </div>
-              </div>
-              <div class="feature-copy">
-                <p class="eyebrow">03 / Compete</p>
-                <h3 id="groups-heading">Play together</h3>
-                <p>
-                  Compare collections with friends and other groups. Check local rankings, collect achievements, and give your next walk a little more purpose.
-                </p>
-                <div class="feature-detail"><span>03</span>Collect together</div>
-              </div>
-            </article>
-          </div>
+          <img class="yellow" src="/media/sticker-nett-hier.webp" alt="" />
+          <img class="mona" src="/media/sticker-mona.webp" alt="" />
+          <img class="leo" src="/media/sticker-davinci.webp" alt="" />
+          <img class="pin" src="/media/penguin.webp" alt="" />
         </div>
       </section>
-
-      <section class="download" id="download" aria-labelledby="download-heading">
-        <div class="download__circle download__circle--top" aria-hidden="true"></div>
-        <div class="download__circle download__circle--bottom" aria-hidden="true"></div>
-        <div class="download__inner container">
-          <div class="download__copy">
-            <p class="eyebrow eyebrow--light">Ready when you are</p>
-            <h2 id="download-heading">Bring your next find home.</h2>
-            <p>Start a shared map for the places, photos, and stickers you want to remember.</p>
+      <section id="features">
+        <div class="preview" data-reveal>
+          <div class="phone" data-phone>
+            <img
+              class="is-shown"
+              src="/media/app-map-phone.webp"
+              alt="Sticker pins and clusters around Karlsruhe"
+              width="780"
+              height="1688"
+            />
+            <img
+              src="/media/app-feed-phone.webp"
+              alt="Feed of sticker photos with likes"
+              width="780"
+              height="1688"
+              loading="lazy"
+            />
+            <img
+              src="/media/app-ranking-phone.webp"
+              alt="Karlsruhe group rankings over the map"
+              width="780"
+              height="1688"
+              loading="lazy"
+            />
           </div>
-          <div class="download__card">
-            <p>Available for iOS and Android</p>
-            <div class="store-buttons" aria-label="Download Stick-It Map">
-              <a class="store-button store-button--accent" href="https://apps.apple.com/de/app/stick-it-map/id6446781455" target="_blank" rel="noopener noreferrer">
-                <span class="store-button__copy">
-                  <span class="store-button__label">Download on</span>
-                  <span class="store-button__name">App Store</span>
-                </span>
-                <svg viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M5 15 15 5m0 0H7m8 0v8" />
-                </svg>
-              </a>
-              <a class="store-button store-button--accent" href="https://play.google.com/store/apps/details?id=com.TheGermanApps.buff_lisa" target="_blank" rel="noopener noreferrer">
-                <span class="store-button__copy">
-                  <span class="store-button__label">Get it on</span>
-                  <span class="store-button__name">Google Play</span>
-                </span>
-                <svg viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M5 15 15 5m0 0H7m8 0v8" />
-                </svg>
-              </a>
-            </div>
+        </div>
+        <div>
+          <h2>One design,<br />one group.</h2>
+          <p>
+            Each group follows a single sticker design. Join friends to see
+            where yours turns up.
+          </p>
+          <details name="features" open>
+            <summary>Map your finds</summary>
+            <p>
+              Take a photo to pin a sticker to its exact spot. Filter the map by
+              group to follow a particular design.
+            </p>
+          </details>
+          <details name="features">
+            <summary>Follow the feed</summary>
+            <p>
+              Browse photos from other sticker hunters and like your favourite
+              finds.
+            </p>
+          </details>
+          <details name="features">
+            <summary>Play together</summary>
+            <p>
+              Earn achievements and compete with other groups in local rankings
+              for cities, regions and countries.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="spotted" aria-labelledby="spotted-heading">
+        <figure class="snap" data-reveal>
+          <img
+            src="/media/find-seoul.webp"
+            alt="A sticker on a steel railing above an autumn street in Seoul"
+            width="880"
+            height="990"
+            loading="lazy"
+          />
+          <svg viewBox="0 0 880 990" aria-hidden="true">
+            <path
+              class="ring"
+              pathLength="1"
+              d="M361 244C283 203 223 318 298 357C379 396 413 244 332 238Q308 234 286 252"
+            />
+            <path class="tail" pathLength="1" d="M588 470Q578 372 414 322" />
+            <path class="head" pathLength="1" d="M446 372L414 322L474 312" />
+            <text x="430" y="596" transform="rotate(-7 430 596)">
+              Seoul, Korea
+            </text>
+          </svg>
+        </figure>
+        <div>
+          <h2 id="spotted-heading">Spotted one?</h2>
+          <p>
+            Snap it where it sticks. Your photo goes on the map, and your group
+            sees how far the design got.
+          </p>
+        </div>
+      </section>
+      <section id="get">
+        <div>
+          <h2>Take it<br />with you.</h2>
+          <p>
+            Open Stick-It Map in your browser on phone or desktop. You’ll need
+            an account to use the app.
+          </p>
+          <a class="open" href="https://stick-it.lr-projects.de/"
+            >Open the web app
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M2 12h19m-8-8 8 8-8 8" /></svg
+          ></a>
+        </div>
+        <div class="screen" data-reveal>
+          <img
+            class="desktop"
+            src="/media/app-map-desktop.webp"
+            width="2880"
+            height="1800"
+            loading="lazy"
+            alt="Desktop map showing sticker pins across Karlsruhe and the sidebar navigation"
+          />
+          <img
+            class="badge"
+            src="/media/penguin.webp"
+            alt=""
+            width="640"
+            height="640"
+            loading="lazy"
+          />
+        </div>
+        <div class="steps">
+          <div>
+            <h3>Install it on your phone</h3>
+            <p>Keep every feature with a shortcut on your home screen.</p>
+          </div>
+          <div>
+            <h4>iPhone</h4>
+            <p>
+              Open the web app in Safari, tap Share and choose Add to Home
+              Screen.
+            </p>
+          </div>
+          <div>
+            <h4>Android</h4>
+            <p>
+              In Chrome, open the menu and choose Install app or Add to Home
+              screen. You can also
+              <a
+                href="https://play.google.com/store/apps/details?id=com.TheGermanApps.buff_lisa"
+                >get it on Google Play</a
+              >.
+            </p>
           </div>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="site-footer__inner container">
-        <a class="brand brand--dark" href="/" aria-label="Stick-It Map home">
-          <img class="brand__mark" src="/icons/logo-round.png" alt="" width="48" height="48" />
-          <span>Stick-It Map</span>
-        </a>
-        <nav aria-label="Footer navigation">
-          <a href="https://stick-it.lr-projects.de/public/privacy-policy">Privacy policy</a>
-          <a href="https://stick-it.lr-projects.de/public/agb">Terms of service</a>
-          <a href="https://lr-projects.de">About us</a>
-          <a href="mailto:info@lr-projects.de">Contact</a>
-          <a href="https://github.com/lr101/stick-it-homepage">GitHub</a>
-        </nav>
-        <p>© 2026 Stick-It Map</p>
-      </div>
+    <footer>
+      <span>© 2026 Stick-It Map</span>
+      <a href="https://stick-it.lr-projects.de/public/privacy-policy"
+        >Privacy policy</a
+      >
+      <a href="https://stick-it.lr-projects.de/public/agb">Terms of service</a>
+      <a href="https://stick-it.lr-projects.de/public/delete-account/code"
+        >Delete account</a
+      >
+      <a href="https://lr-projects.de">About us</a>
+      <a href="mailto:info@lr-projects.de">Contact</a>
+      <a href="https://github.com/lr101/stick-it-homepage">GitHub</a>
     </footer>
-
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
